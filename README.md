@@ -1,6 +1,6 @@
-# Maze Chase
+# Pac-Man
 
-A terminal maze-chase game written in Java, built by hand as a practice project
+A terminal Pac-Man-style game written in Java, built by hand as a practice project
 for object-oriented design, game logic and design patterns.
 
 ## Goals
