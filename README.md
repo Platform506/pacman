@@ -5,12 +5,18 @@ for object-oriented design, game logic and design patterns.
 
 ## Goals
 
-- MVP: turn-based game in the terminal, focused on game logic.
+- MVP: real-time game in the terminal, focused on game logic.
 - Keep logic separate from input and rendering, so a graphical version can be
   added later without touching the core.
 - Practice patterns such as Strategy, State and Observer.
 
 ## Requirements
 
-- Java 21+
-- Maven
+- Java 27 (`JAVA_HOME` must point to it, Maven uses it)
+- Maven 3.9+
+
+## Build and run
+
+```
+mvn compile exec:java -Dexec.mainClass=Main
+```
